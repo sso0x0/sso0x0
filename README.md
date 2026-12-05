@@ -64,13 +64,10 @@
 
 <sub>· · · ✦ · · ·</sub>
 
-&nbsp;
-
 <img src="./assets/pikmin-ice.webp" width="110"/>
 
 ### Contact
 
-<a href="https://instagram.com/sso0_0_"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white"/></a>
 <a href="https://app.notion.com/p/Portfolio-2fdb0b9f29d580eb9520c21e34ec1e9b"><img src="https://img.shields.io/badge/Notion-000000?style=flat-square&logo=notion&logoColor=white"/></a>
 <a href="mailto:a58376810@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white"/></a>
 
