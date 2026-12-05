@@ -1,4 +1,4 @@
-<img src="./assets/banner.webp" width="100%"/>
+<img src="./assets/banner.png" width="100%"/>
 
 <div align="center">
 
