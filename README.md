@@ -1,4 +1,4 @@
-<img src="./assets/banner.png" width="100%"/>
+<img src="./assets/banner.webp" width="100%"/>
 
 <div align="center">
 
@@ -40,7 +40,7 @@
 
 &nbsp;
 
-<img src="./assets/pikmin-ice.png" width="70"/>
+<img src="./assets/pikmin-ice.webp" width="70"/>
 
 ### Contact
 
